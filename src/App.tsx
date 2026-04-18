@@ -1,7 +1,6 @@
 import { useEffect } from 'react'
 import {
   Blend,
-  Camera,
   DoorOpen,
   Phone,
   PanelsTopLeft,
@@ -13,6 +12,8 @@ import photo1 from './assets/photo1.jpeg'
 import photo2 from './assets/photo2.jpeg'
 import photo3 from './assets/photo3.jpeg'
 import photo4 from './assets/photo4.jpeg'
+import instagramIcon from './assets/instagram.png'
+import logo from './assets/logo.png'
 import './App.css'
 
 const PHONE_DISPLAY = '+90 544 413 0923'
@@ -224,7 +225,7 @@ function App() {
       <header className="site-header">
         <div className="container nav-row">
           <a className="brand" href="#anasayfa" aria-label="Osmaniye Sineklik anasayfa">
-            <span className="brand-mark">OS</span>
+            <img className="brand-logo" src={logo} alt="Osmaniye Sineklik logosu" />
             <span>
               <strong>Osmaniye Sineklik</strong>
               <small>Ölçüye özel yerel çözümler</small>
@@ -264,7 +265,12 @@ function App() {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  <Camera aria-hidden="true" size={18} />
+                  <img
+                    className="social-icon-image"
+                    src={instagramIcon}
+                    alt=""
+                    aria-hidden="true"
+                  />
                   <span>Instagram&apos;da İncele</span>
                 </a>
               </div>
@@ -447,7 +453,12 @@ function App() {
                 target="_blank"
                 rel="noreferrer"
               >
-                <Camera aria-hidden="true" size={18} />
+                <img
+                  className="social-icon-image"
+                  src={instagramIcon}
+                  alt=""
+                  aria-hidden="true"
+                />
                 <span>Instagram Profili</span>
               </a>
               <p className="contact-note">
