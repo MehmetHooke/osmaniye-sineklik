@@ -478,7 +478,7 @@ function App() {
           </div>
           <div className="footer-meta">
             <p>© 2026 Osmaniye Sineklik. Tüm hakları saklıdır.</p>
-            <p>Siteyi yapan: Mehmet Höke</p>
+            <p>Powered By Mehmet Höke</p>
           </div>
         </div>
       </footer>
